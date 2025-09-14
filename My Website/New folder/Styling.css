@@ -1,0 +1,44 @@
+.grid p{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    column-width: 60%;
+    margin:0 auto;
+    background-color: white;
+    position:absolute;
+    left:30%;
+    bottom:40%;
+    top:71%;
+    right:30%;
+    font-size: 21px;
+    font-family: cursive;
+}
+img{
+    padding-left:42%;
+    padding-right:30%;
+    padding-top:1.5%;
+}
+h1{
+    text-align: center;
+    margin-top: 120px;
+    font-size: 60px;
+    font-family:cursive;
+    color: rgb(248, 237, 141);
+    background-color:white;
+    border-style:double;
+    border-color:rgb(139, 191, 247) ;
+}
+body{
+    background-image: url('bg-app.jpg');
+    background-size:cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+}
+.back{
+    font-family: cursive;
+    font-size: 30px;
+    margin-top: -31%;
+    margin-left: 1%;
+}

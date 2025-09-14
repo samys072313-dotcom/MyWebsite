@@ -1,0 +1,45 @@
+h1{
+    text-align: center;
+    margin-top: 70px;
+    font-size: 60px;
+    font-family:cursive;
+    color:rgb(139, 191, 247) ;
+    background-color:white;
+    border-style:double;
+    border-color:rgb(248, 237, 141) ;
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+    font-family:cursive;
+    color:rgb(139, 191, 247) ;
+    background-color:white;
+    border-style:double;
+    border-color:rgb(248, 237, 141) ;
+    margin-bottom: 200px;
+}
+body{
+    background-image: url('bg-app.jpg');
+    background-size:cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+}
+.me{
+    font-family: cursive;
+    font-size:29px;
+    margin-right:40px;
+    margin-top:10px;
+}
+.menu{
+    margin-top:-480px;
+    margin-left:5px;
+}
+.settings{
+    margin-top: 460px;
+    margin-left:10px;
+}
+.icons{
+    display:flex;
+}
